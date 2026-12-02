@@ -4,8 +4,8 @@
             "coins": 65085,
             "lang": "en",
             "stats": {
-                "games_played": 25,
-                "money_wagered": 29450,
+                "games_played": 26,
+                "money_wagered": 89450,
                 "money_won": 23444
             },
             "last_earn": 1775985481.9123611,
@@ -112,6 +112,21 @@
             "max_depth": 0,
             "level": 1,
             "lang": "zh"
+        },
+        "973928719318142977": {
+            "coins": 1000,
+            "xp": 0,
+            "mine_px": 3,
+            "mine_depth": 0,
+            "sack": 0,
+            "durability": 50,
+            "repairing": false,
+            "repair_end": 0,
+            "inventory": [
+                "Pickaxe Lvl 1"
+            ],
+            "max_depth": 0,
+            "level": 1
         }
     },
     "lottery": {
